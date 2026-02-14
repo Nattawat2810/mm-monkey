@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+  <extensions />
+  <archetypes>
+    <Item type="CBaseArchetypeDef">
+      <guid value="0"/>
+      <flags value="537001984" />
+      <loadFlags value="537001984" />
+      <specialAttribute value="0" />
+      <bsCentre x="-0.0036809146" y="-0.011731729" z="0.16201255" />
+      <bsRadius value="0.27977306" />
+      <bbMin x="-0.16023736" y="-0.168175" z="-0.009126425" />
+      <bbMax x="0.15287553" y="0.14471154" z="0.33315152" />
+      <lodDist value="120" />
+      <hdTextureDist value="60.0"/>
+      <name>p_pmonkey01</name>
+      <textureDictionary>p_pmonkey01</textureDictionary>
+      <physicsDictionary>p_pmonkey01</physicsDictionary>
+      <clipDictionary />
+      <drawableDictionary />
+      <assetType>ASSET_TYPE_DRAWABLE</assetType>
+      <assetName>p_pmonkey01</assetName>
+      <extensions />
+      <redm_loves_you_a68fd88a5afa0b22 />
+    </Item>
+  </archetypes>
+  <name>p_pmonkey01</name>
+  <dependencies />
+  <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>
